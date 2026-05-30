@@ -1,0 +1,23 @@
+GFP_AEQVI|Green fluorescent protein|fluorescent
+HBA_HUMAN|Hemoglobin subunit alpha|oxygen_transport
+HBB_HUMAN|Hemoglobin subunit beta|oxygen_transport
+MYG_HUMAN|Myoglobin|oxygen_transport
+CYC_HUMAN|Cytochrome c|electron_transport
+LYZ_HUMAN|Lysozyme C|hydrolase
+TRY1_HUMAN|Trypsin-1|hydrolase
+P53_HUMAN|Cellular tumor antigen p53|transcription_factor
+UBIQ_HUMAN|Ubiquitin|protein_degradation
+ALBU_HUMAN|Serum albumin|transport
+SRC_HUMAN|Proto-oncogene tyrosine-protein kinase Src|kinase
+PPIA_HUMAN|Peptidyl-prolyl cis-trans isomerase A|isomerase
+ACTB_HUMAN|Actin cytoplasmic 1|structural
+TPM1_HUMAN|Tropomyosin alpha-1|structural
+INS_HUMAN|Insulin|signaling
+EGF_HUMAN|Pro-epidermal growth factor|signaling
+VEGFA_HUMAN|Vascular endothelial growth factor A|signaling
+CASP3_HUMAN|Caspase-3|protease
+KCRM_HUMAN|Creatine kinase M-type|kinase
+HSP7C_HUMAN|Heat shock 70 kDa protein 1A|chaperone
+CSN2_BOVIN|Beta-casein|milk_protein
+CAS1_BOVIN|Alpha-S1-casein|milk_protein
+OVAL_CHICK|Ovalbumin|egg_protein
