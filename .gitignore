@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+clinvar_cache/
+*.pyc
+.DS_Store
